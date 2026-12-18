@@ -1120,6 +1120,10 @@ If you know a project that would fall into my weird criteria, feel free to sugge
 
 
 ## Other
+
+[<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/smresponsibilities/diypets](https://github.com/smresponsibilities/diypets) - Free Rust desktop pets with built-in animals and a custom sprite creator
+
+[<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/smresponsibilities/flight-sun-tracker](https://github.com/smresponsibilities/flight-sun-tracker) - Flight-route solar calculator for estimating direct-sun exposure by window-seat side
 [<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/astralapp/astral](https://github.com/astralapp/astral) - GitHub Stars organizer
 
 [<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/download-directory/download-directory](https://github.com/download-directory/download-directory.github.io) - Download GitHub repo directories
